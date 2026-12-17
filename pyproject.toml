@@ -1,0 +1,17 @@
+[project]
+name = "a-ponte-central-de-salas"
+version = "1.0.0"
+description = "Desafio A Ponte: servidor MCP (SDK oficial v2, spec 2026-07-28) e agente A2A v1.0 que e host MCP por dentro. Sem LLM."
+readme = "README.md"
+requires-python = ">=3.11"
+# Versoes travadas (==). O uv.lock trava tambem as dependencias transitivas.
+dependencies = [
+    "mcp==2.3.0",
+    "httpx==0.29.0",
+    "starlette==1.10.0",
+    "uvicorn==0.58.0",
+    "pydantic==2.14.4",
+]
+
+[tool.uv]
+package = false
